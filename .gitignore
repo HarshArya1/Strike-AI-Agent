@@ -1,0 +1,9 @@
+# Ignore sensitive API keys
+.env
+
+# Ignore heavy dependencies
+node_modules/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
